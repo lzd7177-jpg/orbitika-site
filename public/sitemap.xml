@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://orbitika.app/</loc><lastmod>2026-10-24</lastmod></url>
   <url><loc>https://orbitika.app/orbitika/</loc><lastmod>2026-10-24</lastmod></url>
-  <url><loc>https://orbitika.app/blog/</loc><lastmod>2026-11-13</lastmod></url>
+  <url><loc>https://orbitika.app/blog/</loc><lastmod>2026-11-22</lastmod></url>
   <url><loc>https://orbitika.app/blog/why-i-built-orbitika/</loc><lastmod>2026-10-29</lastmod></url>
   <url><loc>https://orbitika.app/blog/old-phone-lab-three-phones-and-how-i-test/</loc><lastmod>2026-10-29</lastmod></url>
   <url><loc>https://orbitika.app/blog/offline-emergency-tools-on-your-phone/</loc><lastmod>2026-10-29</lastmod></url>
@@ -25,7 +25,6 @@
   <url><loc>https://orbitika.app/blog/first-aid-guide-offline-5-languages/</loc><lastmod>2026-10-29</lastmod></url>
   <url><loc>https://orbitika.app/blog/must-try-local-food-by-country/</loc><lastmod>2026-10-29</lastmod></url>
   <url><loc>https://orbitika.app/blog/gift-and-souvenir-checklist-offline/</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://orbitika.app/blog/height-measure-photo-tool-offline/</loc><lastmod>2026-10-29</lastmod></url>
   <url><loc>https://orbitika.app/blog/emergency-translator-14-languages-offline/</loc><lastmod>2026-10-29</lastmod></url>
   <url><loc>https://orbitika.app/blog/lucky-numbers-lottery-picker-offline/</loc><lastmod>2026-11-01</lastmod></url>
   <url><loc>https://orbitika.app/blog/horoscope-western-and-chinese-zodiac-offline/</loc><lastmod>2026-11-01</lastmod></url>
@@ -34,11 +33,10 @@
   <url><loc>https://orbitika.app/blog/stopwatch-flip-digit-timer-offline/</loc><lastmod>2026-11-02</lastmod></url>
   <url><loc>https://orbitika.app/blog/noodle-timer-ramen-cup-noodle-offline/</loc><lastmod>2026-11-02</lastmod></url>
   <url><loc>https://orbitika.app/blog/birthday-and-anniversary-reminders-offline/</loc><lastmod>2026-11-02</lastmod></url>
-  <url><loc>https://orbitika.app/blog/focus-timer-pomodoro-presets-offline/</loc><lastmod>2026-11-02</lastmod></url>
+  <url><loc>https://orbitika.app/blog/focus-timer-pomodoro-presets-offline/</loc><lastmod>2026-11-22</lastmod></url>
   <url><loc>https://orbitika.app/blog/score-board-keep-score-offline/</loc><lastmod>2026-11-02</lastmod></url>
   <url><loc>https://orbitika.app/blog/water-tracker-8-glasses-a-day-offline/</loc><lastmod>2026-11-04</lastmod></url>
   <url><loc>https://orbitika.app/blog/sleep-sounds-nine-offline-ambient-sounds/</loc><lastmod>2026-11-04</lastmod></url>
-  <url><loc>https://orbitika.app/blog/wifi-signal-meter-dbm-offline/</loc><lastmod>2026-11-04</lastmod></url>
   <url><loc>https://orbitika.app/blog/survival-guide-8-topics-5-languages-offline/</loc><lastmod>2026-11-04</lastmod></url>
   <url><loc>https://orbitika.app/blog/location-share-copy-gps-coordinates-offline/</loc><lastmod>2026-11-04</lastmod></url>
   <url><loc>https://orbitika.app/blog/reverse-text-tool-offline/</loc><lastmod>2026-11-04</lastmod></url>
@@ -53,4 +51,12 @@
   <url><loc>https://orbitika.app/blog/travel-conversion-cheat-sheet-km-miles-celsius/</loc><lastmod>2026-11-08</lastmod></url>
   <url><loc>https://orbitika.app/blog/travel-packing-checklist-what-to-pack/</loc><lastmod>2026-11-08</lastmod></url>
   <url><loc>https://orbitika.app/blog/emergency-numbers-by-country-police-ambulance-fire/</loc><lastmod>2026-11-13</lastmod></url>
+  <url><loc>https://orbitika.app/blog/breathing-exercise-box-478-simple-offline/</loc><lastmod>2026-11-22</lastmod></url>
+  <url><loc>https://orbitika.app/blog/savings-tracker-piggy-bank-target-offline/</loc><lastmod>2026-11-22</lastmod></url>
+  <url><loc>https://orbitika.app/blog/pet-care-tracker-vaccines-worming-vet-offline/</loc><lastmod>2026-11-22</lastmod></url>
+  <url><loc>https://orbitika.app/blog/mood-tracker-daily-check-in-offline/</loc><lastmod>2026-11-22</lastmod></url>
+  <url><loc>https://orbitika.app/blog/fruit-and-vege-tracker-5-a-day-offline/</loc><lastmod>2026-11-22</lastmod></url>
+  <url><loc>https://orbitika.app/blog/sleep-log-hours-and-quality-offline/</loc><lastmod>2026-11-22</lastmod></url>
+  <url><loc>https://orbitika.app/blog/countdown-year-in-pixels-goals-offline/</loc><lastmod>2026-11-22</lastmod></url>
+  <url><loc>https://orbitika.app/blog/offline-habit-and-health-trackers/</loc><lastmod>2026-11-22</lastmod></url>
 </urlset>
